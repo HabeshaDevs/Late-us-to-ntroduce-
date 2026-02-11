@@ -73,8 +73,8 @@ I am a passionate **Software Developer** from Ethiopia with hands-on experience 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tsedeysolomons&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tsedeysolomons&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=HabeshaDevs&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HabeshaDevs&theme=tokyonight" />
 </p>
 
 ---
